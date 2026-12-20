@@ -58,3 +58,5 @@ footer{font:11px "Playfair Display",serif;letter-spacing:1px;color:#c89bad;margi
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 @keyframes flap{0%,35%,100%{transform:rotateX(0)}55%,80%{transform:rotateX(145deg)}}
 @media(max-width:480px){.page{margin-top:18px}.gift-shell{padding:25px 19px 19px}.letter-paper{padding:21px 18px}.letter-paper p{font-size:13.5px}.flower-one{right:12px}.flower-two{left:10px}}
+
+.letter-paper .moved-intro{margin:18px 0 25px;padding-bottom:18px;border-bottom:1px dashed #f0c6d7}
